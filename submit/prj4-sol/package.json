@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "parcel": "^2.9.3",
-    "shx": "^0.3.4",
+    "shx": "^0.4.0",
     "typescript": "^5.1.6"
   }
 }
